@@ -1,0 +1,5 @@
+#include "Generated.xcconfig"
+
+APP_DISPLAY_NAME = CareSync Staging
+PRODUCT_BUNDLE_IDENTIFIER = com.caresync.app.staging
+FLUTTER_FLAVOR = staging
