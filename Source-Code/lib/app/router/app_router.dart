@@ -9,6 +9,8 @@ import 'package:caresync/features/auth/presentation/screens/login_screen.dart';
 import 'package:caresync/features/auth/presentation/screens/register_screen.dart';
 import 'package:caresync/features/auth/presentation/screens/reset_password_screen.dart';
 import 'package:caresync/features/auth/presentation/screens/unauthorized_screen.dart';
+import 'package:caresync/features/caregivers/presentation/screens/accept_invitation_screen.dart';
+import 'package:caresync/features/caregivers/presentation/screens/caregivers_screen.dart';
 import 'package:caresync/features/shell/presentation/screens/handover_tab_screen.dart';
 import 'package:caresync/features/shell/presentation/screens/home_tab_screen.dart';
 import 'package:caresync/features/shell/presentation/screens/more_tab_screen.dart';
@@ -144,6 +146,18 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.notificationsPath,
         name: AppRoutes.notificationsName,
         builder: (context, state) => const NotificationsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.caregiversPath,
+        name: AppRoutes.caregiversName,
+        builder: (context, state) => const CaregiversScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.acceptInvitationPath,
+        name: AppRoutes.acceptInvitationName,
+        builder: (context, state) => AcceptInvitationScreen(
+          initialToken: state.uri.queryParameters['token'],
+        ),
       ),
       GoRoute(
         path: AppRoutes.loginPath,

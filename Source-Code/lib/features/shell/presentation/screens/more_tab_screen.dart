@@ -112,6 +112,14 @@ class MoreTabScreen extends ConsumerWidget {
           child: Column(
             children: [
               ListTile(
+                leading: const Icon(Icons.group_outlined),
+                title: const Text('Care Team & Invitations'),
+                subtitle: const Text('Roles, assignments & invitations'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => context.push(AppRoutes.caregiversPath),
+              ),
+              const Divider(height: 1),
+              ListTile(
                 leading: const Icon(Icons.notifications_outlined),
                 title: const Text('Notifications'),
                 subtitle: Text('$unreadCount unread'),

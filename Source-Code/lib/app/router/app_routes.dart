@@ -18,6 +18,12 @@ abstract final class AppRoutes {
   static const String notificationsPath = '/notifications';
   static const String notificationsName = 'notifications';
 
+  static const String caregiversPath = '/caregivers';
+  static const String caregiversName = 'caregivers';
+
+  static const String acceptInvitationPath = '/accept-invitation';
+  static const String acceptInvitationName = 'accept-invitation';
+
   static const String loginPath = '/login';
   static const String loginName = 'login';
 
