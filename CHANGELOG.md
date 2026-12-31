@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [72699bd] - 2026-12-31 12:47:00 IST
+
+- **Progression**: `b3e42a5` --> `9a6cf8e` --> `72699bd`
+- **Old Commit Hash**: `b3e42a5` (changelog commit: `9a6cf8e`)
+- **New Commit Hash**: `72699bd`
+- **Timestamp (IST)**: `2026-12-31 12:47:00 IST`
+- **Commit Message**: `chore(deps): configure riverpod, gorouter, supabase, drift and strict linting`
+
+### Progression Summary
+Added flutter_riverpod, go_router, supabase_flutter, drift, drift_flutter, flutter_secure_storage, logger, and equatable.
+Added drift_dev, build_runner, very_good_analysis, and mocktail as dev dependencies and removed redundant flutter_lints.
+Configured strict static analysis with strict-casts, strict-inference, strict-raw-types, package imports, and generated-file exclusions.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [b3e42a5] - 2026-12-31 12:45:00 IST
 
 - **Progression**: `9942621` --> `b3e42a5`
