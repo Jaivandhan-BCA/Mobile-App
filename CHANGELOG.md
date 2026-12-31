@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c1754d6] - 2026-12-31 13:30:00 IST
+
+- **Progression**: `5e5159f` --> `30e71a7` --> `c1754d6`
+- **Old Commit Hash**: `5e5159f` (changelog commit: `30e71a7`)
+- **New Commit Hash**: `c1754d6`
+- **Timestamp (IST)**: `2026-12-31 13:30:00 IST`
+- **Commit Message**: `feat(shell): add 5-tab responsive shell, recipient selector and notifications`
+
+### Progression Summary
+Added CareRecipientSummary and AppNotification domain models plus Riverpod shell_providers.
+Added ResponsiveScaffoldShell adapting between bottom NavigationBar (<600px) and NavigationRail (>=600px) for Home, Tasks, Handover, Notes, and More.
+Added RecipientSelectorButton/sheet, NotificationsScreen with unread badge/mark-read, and all 5 tab screens.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [5e5159f] - 2026-12-31 13:27:00 IST
 
 - **Progression**: `3f67ab0` --> `bf22bbf` --> `5e5159f`
