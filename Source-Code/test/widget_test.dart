@@ -39,9 +39,7 @@ void main() {
     expect(find.text('Sign In'), findsOneWidget);
   });
 
-  testWidgets('renders CareSync Workspace when authenticated as admin', (
-    tester,
-  ) async {
+  testWidgets('renders 5-tab Home shell when authenticated', (tester) async {
     const adminUser = AuthUser(
       id: 'user-1',
       email: 'admin@caresync.app',
@@ -66,8 +64,10 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('CareSync Staging'), findsOneWidget);
-    expect(find.text('CareSync Workspace'), findsOneWidget);
-    expect(find.text('Admin Privileges Active'), findsOneWidget);
+    expect(find.text('Hello, Dr. Jane'), findsOneWidget);
+    expect(find.text('Tasks'), findsOneWidget);
+    expect(find.text('Handover'), findsOneWidget);
+    expect(find.text('Notes'), findsOneWidget);
+    expect(find.text('More'), findsOneWidget);
   });
 }

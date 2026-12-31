@@ -1,7 +1,22 @@
 /// Named route paths and identifiers for CareSync navigation.
 abstract final class AppRoutes {
-  static const String homePath = '/';
+  static const String homePath = '/home';
   static const String homeName = 'home';
+
+  static const String tasksPath = '/tasks';
+  static const String tasksName = 'tasks';
+
+  static const String handoverPath = '/handover';
+  static const String handoverName = 'handover';
+
+  static const String notesPath = '/notes';
+  static const String notesName = 'notes';
+
+  static const String morePath = '/more';
+  static const String moreName = 'more';
+
+  static const String notificationsPath = '/notifications';
+  static const String notificationsName = 'notifications';
 
   static const String loginPath = '/login';
   static const String loginName = 'login';
