@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4946c7c] - 2026-12-31 14:36:00 IST
+
+- **Progression**: `c682eb1` --> `31bba54` --> `4946c7c`
+- **Old Commit Hash**: `c682eb1` (changelog commit: `31bba54`)
+- **New Commit Hash**: `4946c7c`
+- **Timestamp (IST)**: `2026-12-31 14:36:00 IST`
+- **Commit Message**: `feat(caregivers): add caregiver domain, permissions and supabase repository`
+
+### Progression Summary
+Added CaregiverMember, CaregiverInvitation, CaregiverPermissions, and CaregiverRepository domain contracts.
+Added SupabaseCaregiverDataSource and SupabaseCaregiverRepository wrapping invitation RPCs, recipient assignments, and access revocation.
+Enforced last-admin protection and deep-link token extraction in CaregiverPermissions.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [c682eb1] - 2026-12-31 14:33:00 IST
 
 - **Progression**: `a2f3b2a` --> `8f25ea0` --> `c682eb1`
