@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b838f70] - 2026-12-31 13:25:00 IST
+
+- **Progression**: `91a3815` --> `7a94de6` --> `b838f70`
+- **Old Commit Hash**: `91a3815` (changelog commit: `7a94de6`)
+- **New Commit Hash**: `b838f70`
+- **Timestamp (IST)**: `2026-12-31 13:25:00 IST`
+- **Commit Message**: `chore(deps): add crypto and local_auth and update lint config`
+
+### Progression Summary
+Added crypto and local_auth dependencies to Source-Code/pubspec.yaml for salted PIN hashing and biometric unlock.
+Updated Source-Code/analysis_options.yaml to allow named-parameter assignment to private fields cleanly.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [91a3815] - 2026-12-31 13:20:00 IST
 
 - **Progression**: `531c198` --> `a05a9fd` --> `91a3815`
