@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7c20770] - 2026-12-31 12:53:30 IST
+
+- **Progression**: `06b87be` --> `1fdf28a` --> `7c20770`
+- **Old Commit Hash**: `06b87be` (changelog commit: `1fdf28a`)
+- **New Commit Hash**: `7c20770`
+- **Timestamp (IST)**: `2026-12-31 12:53:30 IST`
+- **Commit Message**: `feat(core): add typed error handling, result wrapper and logger`
+
+### Progression Summary
+Added sealed AppException and domain Failure hierarchies with user-safe error messages and codes.
+Added exhaustive Result<T> (Success/Err), mapExceptionToFailure (including Supabase/network/format errors), and GlobalErrorHandler.
+Added environment-aware AppLogger and Riverpod appLoggerProvider gated by EnvConfig.enableLogging.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [06b87be] - 2026-12-31 12:51:30 IST
 
 - **Progression**: `4595c88` --> `80e9aa1` --> `06b87be`
