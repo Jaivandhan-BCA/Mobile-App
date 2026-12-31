@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [262a876] - 2026-12-31 12:56:00 IST
+
+- **Progression**: `7c20770` --> `8830331` --> `262a876`
+- **Old Commit Hash**: `7c20770` (changelog commit: `8830331`)
+- **New Commit Hash**: `262a876`
+- **Timestamp (IST)**: `2026-12-31 12:56:00 IST`
+- **Commit Message**: `feat(data): add supabase client provider and drift database shell`
+
+### Progression Summary
+Added Drift AppDatabase shell with generated app_database.g.dart and singleton Riverpod appDatabaseProvider.
+Added SecureSupabaseLocalStorage backed by FlutterSecureStorage to avoid plaintext auth session persistence.
+Added initializeSupabase using publishableKey, safe skip when unconfigured, and Riverpod client providers.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [7c20770] - 2026-12-31 12:53:30 IST
 
 - **Progression**: `06b87be` --> `1fdf28a` --> `7c20770`
