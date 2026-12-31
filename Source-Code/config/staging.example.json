@@ -1,0 +1,7 @@
+{
+  "APP_ENV": "staging",
+  "SUPABASE_URL": "https://your-staging-project.supabase.co",
+  "SUPABASE_ANON_KEY": "your-staging-supabase-anon-key",
+  "API_BASE_URL": "https://staging-api.caresync.example.com",
+  "ENABLE_LOGGING": "true"
+}

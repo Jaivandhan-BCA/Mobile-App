@@ -46,3 +46,15 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Environment & secret configuration files
+.env
+.env.*
+!.env.example
+config/*.json
+!config/*.example.json
+android/local.properties
+*.jks
+*.keystore
+key.properties
+

@@ -1,0 +1,7 @@
+{
+  "APP_ENV": "dev",
+  "SUPABASE_URL": "https://your-dev-project.supabase.co",
+  "SUPABASE_ANON_KEY": "your-dev-supabase-anon-key",
+  "API_BASE_URL": "https://dev-api.caresync.example.com",
+  "ENABLE_LOGGING": "true"
+}
