@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [06b87be] - 2026-12-31 12:51:30 IST
+
+- **Progression**: `4595c88` --> `80e9aa1` --> `06b87be`
+- **Old Commit Hash**: `4595c88` (changelog commit: `80e9aa1`)
+- **New Commit Hash**: `06b87be`
+- **Timestamp (IST)**: `2026-12-31 12:51:30 IST`
+- **Commit Message**: `feat(core): add secure configuration and dart-define environment setup`
+
+### Progression Summary
+Added AppFlavor enum, EnvConfig loader with HTTPS/prod validation, and SecureStorageService backed by FlutterSecureStorage.
+Added dev, staging, and prod example JSON config templates for --dart-define-from-file without committing real secrets.
+Updated Source-Code/.gitignore to ignore .env files, runtime config JSONs, local.properties, and Android signing keys.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [4595c88] - 2026-12-31 12:49:30 IST
 
 - **Progression**: `72699bd` --> `ed47c1d` --> `4595c88`
