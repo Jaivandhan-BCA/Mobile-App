@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [91a3815] - 2026-12-31 13:20:00 IST
+
+- **Progression**: `531c198` --> `a05a9fd` --> `91a3815`
+- **Old Commit Hash**: `531c198` (changelog commit: `a05a9fd`)
+- **New Commit Hash**: `91a3815`
+- **Timestamp (IST)**: `2026-12-31 13:20:00 IST`
+- **Commit Message**: `test(db): add pgTAP database tests, seed data, docs and CI job`
+
+### Progression Summary
+Added pgTAP test suites verifying schema/FKs/RLS flags, household isolation, versioning conflicts, audit logs, and immutable handovers.
+Added local development seed data (supabase/seed.sql) and schema/security documentation (docs/database.md).
+Added database_tests job to .github/workflows/ci.yml to run supabase db reset and supabase test db in CI.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [531c198] - 2026-12-31 13:18:00 IST
 
 - **Progression**: `98103a5` --> `362ca55` --> `531c198`
