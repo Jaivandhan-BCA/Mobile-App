@@ -21,6 +21,7 @@ linter:
     # Relaxed only where pragmatism helps without sacrificing safety.
     public_member_api_docs: false
     unnecessary_type_name_in_constructor: false
+    prefer_initializing_formals: false
     # Enforce clean, consistent imports and immutability.
     always_use_package_imports: true
     avoid_print: true
