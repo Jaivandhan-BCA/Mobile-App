@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [531c198] - 2026-12-31 13:18:00 IST
+
+- **Progression**: `98103a5` --> `362ca55` --> `531c198`
+- **Old Commit Hash**: `98103a5` (changelog commit: `362ca55`)
+- **New Commit Hash**: `531c198`
+- **Timestamp (IST)**: `2026-12-31 13:18:00 IST`
+- **Commit Message**: `feat(db): add versioning, immutable handover snapshots, audit logs and RLS`
+
+### Progression Summary
+Added optimistic row versioning (bump_row_version) across all mutable CareSync tables with SQLSTATE 40001 conflict detection.
+Added immutable handover_snapshots with monotonic per-household numbering, previous_snapshot_id linking, SHA-256 checksums, and atomic RPC.
+Added immutable audit_logs with automatic INSERT/UPDATE/DELETE capture triggers across all domain tables.
+Enabled strict RLS and household isolation policies with security-definer membership and role helpers.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [98103a5] - 2026-12-31 13:15:00 IST
 
 - **Progression**: `24327bb` --> `b055e85` --> `98103a5`
