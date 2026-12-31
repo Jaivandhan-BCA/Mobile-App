@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4595c88] - 2026-12-31 12:49:30 IST
+
+- **Progression**: `72699bd` --> `ed47c1d` --> `4595c88`
+- **Old Commit Hash**: `72699bd` (changelog commit: `ed47c1d`)
+- **New Commit Hash**: `4595c88`
+- **Timestamp (IST)**: `2026-12-31 12:49:30 IST`
+- **Commit Message**: `build(flavors): configure dev, staging and prod flavors for android and ios`
+
+### Progression Summary
+Added Android Gradle productFlavors (dev, staging, prod) under the environment dimension with distinct IDs and labels.
+Set Android minSdk to 23, added INTERNET permission, and disabled allowBackup in AndroidManifest.xml.
+Added iOS Dev/Staging/Prod xcconfig files, shared Xcode schemes, Info.plist variables, and Xcode build configurations.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [72699bd] - 2026-12-31 12:47:00 IST
 
 - **Progression**: `b3e42a5` --> `9a6cf8e` --> `72699bd`
