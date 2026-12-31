@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3f67ab0] - 2026-12-31 13:26:00 IST
+
+- **Progression**: `b838f70` --> `771519f` --> `3f67ab0`
+- **Old Commit Hash**: `b838f70` (changelog commit: `771519f`)
+- **New Commit Hash**: `3f67ab0`
+- **Timestamp (IST)**: `2026-12-31 13:26:00 IST`
+- **Commit Message**: `feat(auth): add domain entities, repository, supabase datasource and app lock`
+
+### Progression Summary
+Added AppRole (admin, caregiver, familyMember, viewer), AuthUser, AuthState, AuthorizationPolicy, and AuthRepository.
+Added SupabaseAuthDataSource and SupabaseAuthRepository for signUp, signIn, signOut, verification, and password reset.
+Added AppLockService with salted SHA-256 PIN storage in SecureStorageService and local_auth biometric support.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [b838f70] - 2026-12-31 13:25:00 IST
 
 - **Progression**: `91a3815` --> `7a94de6` --> `b838f70`
