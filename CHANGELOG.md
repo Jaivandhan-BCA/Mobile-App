@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c682eb1] - 2026-12-31 14:33:00 IST
+
+- **Progression**: `a2f3b2a` --> `8f25ea0` --> `c682eb1`
+- **Old Commit Hash**: `a2f3b2a` (changelog commit: `8f25ea0`)
+- **New Commit Hash**: `c682eb1`
+- **Timestamp (IST)**: `2026-12-31 14:33:00 IST`
+- **Commit Message**: `feat(db): add caregiver invitations, recipient assignments and access revocation RPCs`
+
+### Progression Summary
+Added household_invitations and recipient_assignments tables with SHA-256 token hashing, audit triggers, and RLS policies.
+Added create_household_invitation, accept_household_invitation, and revoke_caregiver_access security-definer RPCs.
+Added pgTAP test suite 04_caregiver_invitations_test.sql verifying invitation acceptance, assignments, and admin-only permissions.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [a2f3b2a] - 2026-12-31 13:31:00 IST
 
 - **Progression**: `c1754d6` --> `1754135` --> `a2f3b2a`
