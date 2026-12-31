@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ce7125f] - 2026-12-31 14:37:00 IST
+
+- **Progression**: `4946c7c` --> `391df36` --> `ce7125f`
+- **Old Commit Hash**: `4946c7c` (changelog commit: `391df36`)
+- **New Commit Hash**: `ce7125f`
+- **Timestamp (IST)**: `2026-12-31 14:37:00 IST`
+- **Commit Message**: `feat(caregivers): add caregivers screen, accept invitation screen, routes and tests`
+
+### Progression Summary
+Added CaregiverTeamController, CaregiversScreen (invite dialog, role updates, recipient assignments, access removal), and AcceptInvitationScreen.
+Wired /caregivers and /accept-invitation routes in app_router.dart and linked from MoreTabScreen.
+Added unit and widget tests in caregiver_management_test.dart; all 28 tests and flutter analyze pass.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [4946c7c] - 2026-12-31 14:36:00 IST
 
 - **Progression**: `c682eb1` --> `31bba54` --> `4946c7c`
