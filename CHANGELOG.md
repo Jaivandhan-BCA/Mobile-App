@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [98103a5] - 2026-12-31 13:15:00 IST
+
+- **Progression**: `24327bb` --> `b055e85` --> `98103a5`
+- **Old Commit Hash**: `24327bb` (changelog commit: `b055e85`)
+- **New Commit Hash**: `98103a5`
+- **Timestamp (IST)**: `2026-12-31 13:15:00 IST`
+- **Commit Message**: `feat(db): add supabase config and core caresync schema migrations`
+
+### Progression Summary
+Added supabase/config.toml and initial PostgreSQL migrations for extensions, custom enums, and updated_at helpers.
+Created profiles, households, household_members, and care_recipients tables with foreign keys and auth signup/owner triggers.
+Created care_tasks, observations, medications, medication_logs, and appointments tables with tenant-scoped partial indexes.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [24327bb] - 2026-12-31 13:04:00 IST
 
 - **Progression**: `fa8b641` --> `4b51b9f` --> `24327bb`
