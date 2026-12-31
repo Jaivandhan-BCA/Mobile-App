@@ -10,14 +10,14 @@ sealed class Result<T> extends Equatable {
   bool get isFailure => this is Err<T>;
 
   T? get dataOrNull => switch (this) {
-        Success<T>(:final value) => value,
-        Err<T>() => null,
-      };
+    Success<T>(:final value) => value,
+    Err<T>() => null,
+  };
 
   Failure? get failureOrNull => switch (this) {
-        Success<T>() => null,
-        Err<T>(:final failure) => failure,
-      };
+    Success<T>() => null,
+    Err<T>(:final failure) => failure,
+  };
 
   /// Transforms the inner success value while propagating failures unchanged.
   Result<R> map<R>(R Function(T value) transform) {

@@ -13,32 +13,25 @@ Failure mapExceptionToFailure(Object error) {
   if (error is AppException) {
     return switch (error) {
       NetworkException(:final message, :final code) => NetworkFailure(
-          message: message,
-          code: code,
-        ),
+        message: message,
+        code: code,
+      ),
       ServerException(:final message, :final code, :final statusCode) =>
-        ServerFailure(
-          message: message,
-          code: code,
-          statusCode: statusCode,
-        ),
+        ServerFailure(message: message, code: code, statusCode: statusCode),
       AuthException(:final message, :final code) => AuthFailure(
-          message: message,
-          code: code,
-        ),
+        message: message,
+        code: code,
+      ),
       StorageException(:final message, :final code) => StorageFailure(
-          message: message,
-          code: code,
-        ),
+        message: message,
+        code: code,
+      ),
       ValidationException(:final message, :final code) => ValidationFailure(
-          message: message,
-          code: code,
-        ),
+        message: message,
+        code: code,
+      ),
       ConfigurationException(:final message, :final code) =>
-        ConfigurationFailure(
-          message: message,
-          code: code,
-        ),
+        ConfigurationFailure(message: message, code: code),
     };
   }
 

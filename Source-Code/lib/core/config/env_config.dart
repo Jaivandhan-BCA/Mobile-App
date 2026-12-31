@@ -80,9 +80,7 @@ class EnvConfig {
     if (!flavor.isProd) return;
     final issues = validate();
     if (issues.isNotEmpty) {
-      throw StateError(
-        'Invalid production configuration: ${issues.join(' ')}',
-      );
+      throw StateError('Invalid production configuration: ${issues.join(' ')}');
     }
   }
 

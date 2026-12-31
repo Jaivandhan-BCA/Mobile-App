@@ -13,12 +13,13 @@ abstract interface class SecureStorageService {
 /// Default [SecureStorageService] backed by [FlutterSecureStorage].
 class FlutterSecureStorageService implements SecureStorageService {
   FlutterSecureStorageService([FlutterSecureStorage? storage])
-      : _storage = storage ??
-            const FlutterSecureStorage(
-              iOptions: IOSOptions(
-                accessibility: KeychainAccessibility.first_unlock_this_device,
-              ),
-            );
+    : _storage =
+          storage ??
+          const FlutterSecureStorage(
+            iOptions: IOSOptions(
+              accessibility: KeychainAccessibility.first_unlock_this_device,
+            ),
+          );
 
   final FlutterSecureStorage _storage;
 

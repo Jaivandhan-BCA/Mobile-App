@@ -9,15 +9,11 @@ import 'package:logger/logger.dart';
 /// log messages.
 class AppLogger {
   AppLogger({required bool enabled})
-      : _enabled = enabled,
-        _logger = Logger(
-          level: enabled ? Level.debug : Level.off,
-          printer: PrettyPrinter(
-            methodCount: 0,
-            errorMethodCount: 8,
-            lineLength: 100,
-          ),
-        );
+    : _enabled = enabled,
+      _logger = Logger(
+        level: enabled ? Level.debug : Level.off,
+        printer: PrettyPrinter(methodCount: 0, lineLength: 100),
+      );
 
   final bool _enabled;
   final Logger _logger;

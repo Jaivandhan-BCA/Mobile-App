@@ -16,10 +16,10 @@ enum AppFlavor {
 
   /// Human-readable display name used in app shells and diagnostics.
   String get displayName => switch (this) {
-        AppFlavor.dev => 'CareSync Dev',
-        AppFlavor.staging => 'CareSync Staging',
-        AppFlavor.prod => 'CareSync',
-      };
+    AppFlavor.dev => 'CareSync Dev',
+    AppFlavor.staging => 'CareSync Staging',
+    AppFlavor.prod => 'CareSync',
+  };
 
   bool get isDev => this == AppFlavor.dev;
   bool get isStaging => this == AppFlavor.staging;

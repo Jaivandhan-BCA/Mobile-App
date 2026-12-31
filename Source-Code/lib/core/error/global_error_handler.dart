@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:caresync/core/logging/app_logger.dart';
 import 'package:flutter/foundation.dart';
 

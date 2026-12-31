@@ -1,30 +1,38 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
+import 'package:caresync/app/app.dart';
+import 'package:caresync/core/config/app_flavor.dart';
+import 'package:caresync/core/config/env_config.dart';
+import 'package:caresync/core/logging/app_logger.dart';
+import 'package:caresync/core/network/supabase_provider.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
-
-import 'package:caresync/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  testWidgets('renders CareSync foundation shell with active flavor', (
+    tester,
+  ) async {
+    const env = EnvConfig(
+      flavor: AppFlavor.staging,
+      supabaseUrl: '',
+      supabaseAnonKey: '',
+      apiBaseUrl: '',
+      enableLogging: true,
+    );
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          envConfigProvider.overrideWithValue(env),
+          appLoggerProvider.overrideWithValue(AppLogger(enabled: false)),
+          supabaseInitializedProvider.overrideWithValue(false),
+        ],
+        child: const CareSyncApp(),
+      ),
+    );
+    await tester.pumpAndSettle();
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    expect(find.text('CareSync Staging'), findsOneWidget);
+    expect(find.text('CareSync Foundation'), findsOneWidget);
+    expect(find.text('staging'), findsOneWidget);
+    expect(find.text('Not configured'), findsOneWidget);
   });
 }

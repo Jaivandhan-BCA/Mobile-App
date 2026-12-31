@@ -6,10 +6,7 @@ import 'package:equatable/equatable.dart';
 /// Failures carry user-safe messages and optional error codes without leaking
 /// raw stack traces or sensitive backend details into the presentation layer.
 sealed class Failure extends Equatable {
-  const Failure({
-    required this.message,
-    this.code,
-  });
+  const Failure({required this.message, this.code});
 
   final String message;
   final String? code;
@@ -53,17 +50,11 @@ final class StorageFailure extends Failure {
 }
 
 final class ValidationFailure extends Failure {
-  const ValidationFailure({
-    required super.message,
-    super.code,
-  });
+  const ValidationFailure({required super.message, super.code});
 }
 
 final class ConfigurationFailure extends Failure {
-  const ConfigurationFailure({
-    required super.message,
-    super.code,
-  });
+  const ConfigurationFailure({required super.message, super.code});
 }
 
 final class UnexpectedFailure extends Failure {

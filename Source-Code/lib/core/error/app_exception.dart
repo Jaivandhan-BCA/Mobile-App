@@ -1,5 +1,5 @@
 /// Base exception thrown by the data layer before being mapped into a domain
-/// [Failure].
+/// `Failure`.
 sealed class AppException implements Exception {
   const AppException({
     required this.message,
@@ -15,7 +15,7 @@ sealed class AppException implements Exception {
 
   @override
   String toString() =>
-      '$runtimeType(code: $code, message: $message, cause: $cause)';
+      'AppException(code: $code, message: $message, cause: $cause)';
 }
 
 /// Thrown when a remote network request fails or times out.
