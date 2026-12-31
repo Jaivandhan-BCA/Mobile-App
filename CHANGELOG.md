@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5e5159f] - 2026-12-31 13:27:00 IST
+
+- **Progression**: `3f67ab0` --> `bf22bbf` --> `5e5159f`
+- **Old Commit Hash**: `3f67ab0` (changelog commit: `bf22bbf`)
+- **New Commit Hash**: `5e5159f`
+- **Timestamp (IST)**: `2026-12-31 13:27:00 IST`
+- **Commit Message**: `feat(auth): add auth screens, role guard, gorouter redirects and tests`
+
+### Progression Summary
+Added LoginScreen, RegisterScreen, EmailVerificationScreen, ForgotPasswordScreen, ResetPasswordScreen, AppLockScreen, UnauthorizedScreen, and RoleGuard.
+Wired reactive GoRouter auth/verification/recovery/lock/authorization redirects and CareSyncApp lifecycle locking.
+Added unit and widget tests for auth flows, role authorization, and App Lock; all 19 tests and flutter analyze pass.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [3f67ab0] - 2026-12-31 13:26:00 IST
 
 - **Progression**: `b838f70` --> `771519f` --> `3f67ab0`
