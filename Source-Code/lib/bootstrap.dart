@@ -7,6 +7,7 @@ import 'package:caresync/core/config/secure_storage_service.dart';
 import 'package:caresync/core/error/global_error_handler.dart';
 import 'package:caresync/core/logging/app_logger.dart';
 import 'package:caresync/core/network/supabase_provider.dart';
+import 'package:caresync/features/auth/presentation/providers/auth_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -29,14 +30,19 @@ Future<void> bootstrap({required AppFlavor flavor}) async {
         logger: logger,
       );
 
+      final container = ProviderContainer(
+        overrides: [
+          envConfigProvider.overrideWithValue(envConfig),
+          appLoggerProvider.overrideWithValue(logger),
+          secureStorageServiceProvider.overrideWithValue(secureStorage),
+          supabaseInitializedProvider.overrideWithValue(supabaseInitialized),
+        ],
+      );
+      await container.read(appLockControllerProvider.notifier).initialize();
+
       runApp(
-        ProviderScope(
-          overrides: [
-            envConfigProvider.overrideWithValue(envConfig),
-            appLoggerProvider.overrideWithValue(logger),
-            secureStorageServiceProvider.overrideWithValue(secureStorage),
-            supabaseInitializedProvider.overrideWithValue(supabaseInitialized),
-          ],
+        UncontrolledProviderScope(
+          container: container,
           child: const CareSyncApp(),
         ),
       );

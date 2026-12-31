@@ -3,19 +3,52 @@ import 'package:caresync/core/config/app_flavor.dart';
 import 'package:caresync/core/config/env_config.dart';
 import 'package:caresync/core/logging/app_logger.dart';
 import 'package:caresync/core/network/supabase_provider.dart';
+import 'package:caresync/features/auth/domain/entities/app_role.dart';
+import 'package:caresync/features/auth/domain/entities/auth_state.dart';
+import 'package:caresync/features/auth/domain/entities/auth_user.dart';
+import 'package:caresync/features/auth/presentation/providers/auth_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('renders CareSync foundation shell with active flavor', (
+  const env = EnvConfig(
+    flavor: AppFlavor.staging,
+    supabaseUrl: '',
+    supabaseAnonKey: '',
+    apiBaseUrl: '',
+    enableLogging: true,
+  );
+
+  testWidgets('renders LoginScreen when unauthenticated', (tester) async {
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          envConfigProvider.overrideWithValue(env),
+          appLoggerProvider.overrideWithValue(AppLogger(enabled: false)),
+          supabaseInitializedProvider.overrideWithValue(false),
+          currentAuthStateProvider.overrideWithValue(
+            const AuthUnauthenticated(),
+          ),
+        ],
+        child: const CareSyncApp(),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Welcome to CareSync'), findsOneWidget);
+    expect(find.text('Sign In'), findsOneWidget);
+  });
+
+  testWidgets('renders CareSync Workspace when authenticated as admin', (
     tester,
   ) async {
-    const env = EnvConfig(
-      flavor: AppFlavor.staging,
-      supabaseUrl: '',
-      supabaseAnonKey: '',
-      apiBaseUrl: '',
-      enableLogging: true,
+    const adminUser = AuthUser(
+      id: 'user-1',
+      email: 'admin@caresync.app',
+      fullName: 'Dr. Jane',
+      role: AppRole.admin,
+      emailVerified: true,
+      accountStatus: AccountStatus.active,
     );
 
     await tester.pumpWidget(
@@ -24,6 +57,9 @@ void main() {
           envConfigProvider.overrideWithValue(env),
           appLoggerProvider.overrideWithValue(AppLogger(enabled: false)),
           supabaseInitializedProvider.overrideWithValue(false),
+          currentAuthStateProvider.overrideWithValue(
+            const AuthAuthenticated(user: adminUser),
+          ),
         ],
         child: const CareSyncApp(),
       ),
@@ -31,8 +67,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('CareSync Staging'), findsOneWidget);
-    expect(find.text('CareSync Foundation'), findsOneWidget);
-    expect(find.text('staging'), findsOneWidget);
-    expect(find.text('Not configured'), findsOneWidget);
+    expect(find.text('CareSync Workspace'), findsOneWidget);
+    expect(find.text('Admin Privileges Active'), findsOneWidget);
   });
 }
