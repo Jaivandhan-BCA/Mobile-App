@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [82e3b15] - 2026-12-31 12:57:00 IST
+
+- **Progression**: `262a876` --> `919d685` --> `82e3b15`
+- **Old Commit Hash**: `262a876` (changelog commit: `919d685`)
+- **New Commit Hash**: `82e3b15`
+- **Timestamp (IST)**: `2026-12-31 12:57:00 IST`
+- **Commit Message**: `feat(app): add riverpod bootstrap, gorouter shell, theme and flavor entrypoints`
+
+### Progression Summary
+Added CareSyncApp root widget with Riverpod ProviderScope, GoRouter skeleton, and Material 3 light/dark themes.
+Added shared bootstrap() wiring EnvConfig, AppLogger, GlobalErrorHandler, SecureStorageService, and Supabase.
+Added main_dev.dart, main_staging.dart, and main_prod.dart entrypoints plus empty features/ and shared/ placeholders.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [262a876] - 2026-12-31 12:56:00 IST
 
 - **Progression**: `7c20770` --> `8830331` --> `262a876`
