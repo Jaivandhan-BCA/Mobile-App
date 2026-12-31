@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [24327bb] - 2026-12-31 13:04:00 IST
+
+- **Progression**: `fa8b641` --> `4b51b9f` --> `24327bb`
+- **Old Commit Hash**: `fa8b641` (changelog commit: `4b51b9f`)
+- **New Commit Hash**: `24327bb`
+- **Timestamp (IST)**: `2026-12-31 13:04:00 IST`
+- **Commit Message**: `docs(ci): add architecture documentation, README and GitHub Actions CI`
+
+### Progression Summary
+Added GitHub Actions CI workflow (.github/workflows/ci.yml) for format, analyze, Drift codegen check, tests, and Android/iOS flavor builds.
+Added docs/architecture.md documenting Clean Architecture boundaries, flavors, secure config, error handling, and CI.
+Updated root README.md with CareSync foundation overview, structure, and verification commands.
+
+### Keylogger Report
+A keylogger log file (`setup/keylogger/Windows/logs/2026-12-31__12-12-46.log`) exists in the workspace.
+Its contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+The untracked log file was excluded from Git staging and commits.
+
+---
+
 ## [fa8b641] - 2026-12-31 13:03:00 IST
 
 - **Progression**: `82e3b15` --> `846e6d2` --> `fa8b641`
