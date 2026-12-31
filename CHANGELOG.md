@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a2f3b2a] - 2026-12-31 13:31:00 IST
+
+- **Progression**: `c1754d6` --> `1754135` --> `a2f3b2a`
+- **Old Commit Hash**: `c1754d6` (changelog commit: `1754135`)
+- **New Commit Hash**: `a2f3b2a`
+- **Timestamp (IST)**: `2026-12-31 13:31:00 IST`
+- **Commit Message**: `feat(router): wire StatefulShellRoute tabs and add shell widget tests`
+
+### Progression Summary
+Updated AppRoutes and appRouterProvider to host the 5-tab StatefulShellRoute.indexedStack and /notifications route.
+Updated widget_test.dart and added app_shell_test.dart verifying 5-tab switching, responsive NavigationRail, recipient selection, and notifications.
+Verified dart format, flutter analyze --fatal-infos --fatal-warnings, and all 22 tests pass.
+
+### Keylogger Report
+Keylogger log files exist in `setup/keylogger/Windows/logs/`.
+Their contents were not read in accordance with the repository privacy policy in setup/AGENTS.md.
+Untracked log files were excluded from Git staging and commits.
+
+---
+
 ## [c1754d6] - 2026-12-31 13:30:00 IST
 
 - **Progression**: `5e5159f` --> `30e71a7` --> `c1754d6`
